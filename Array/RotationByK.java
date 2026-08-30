@@ -1,9 +1,7 @@
-import java.util.Arrays;
-
 public class RotationByK {
     public static void main(String[] args) {
         int[] arr = {1,2,3,4,5};
-        rotate(arr, 1);
+        rotate(arr, 2);
         System.out.println(Arrays.toString(arr));
     }
 
@@ -23,8 +21,8 @@ public class RotationByK {
         // [1,2,3,4,5] -> Right Rpotate by 2
         // 1. -> [5,1,2,3,4]
         // 2. -> [4,5,1,2,3]
-        reverse(arr, k, n-1);
-        reverse(arr, 0, k);
         reverse(arr, 0, n-1);
+        reverse(arr, 0, k-1);
+        reverse(arr, k, n-1);
     }
 }
