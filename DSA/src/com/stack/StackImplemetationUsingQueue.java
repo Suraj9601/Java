@@ -1,4 +1,4 @@
-package com.Queue;
+package com.stack;
 
 public class StackImplemetationUsingQueue {
 
