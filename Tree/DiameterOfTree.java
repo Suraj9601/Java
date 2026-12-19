@@ -1,5 +1,3 @@
-package Tree;
-
 public class DiameterOfTree {
     static class Node {
         int data;
@@ -29,6 +27,16 @@ public class DiameterOfTree {
         int rh = height(root.right);
         int h = Math.max(lh, rh) + 1;
         return h;
+    }
+
+    public static int diameterOfTree(Node root) {
+        if(root == null) {
+            return 0;
+        }
+        int ld = diameterOfTree(root.left);
+        int rd = diameterOfTree(root.right);
+        int lh = height(root.left);
+        int rh = height(root.right);
     }
 
     public static void main(String[] args) {
